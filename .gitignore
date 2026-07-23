@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+*.log
+server/sample-logs.json
+!server/sample-data/
